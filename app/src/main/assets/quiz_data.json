@@ -1,0 +1,150 @@
+[
+  {
+    "title": "1. Java Cơ Bản (Nhập môn)",
+    "description": "Biến, Kiểu dữ liệu, Toán tử và Cấu trúc điều khiển.",
+    "duration": 15,
+    "passThreshold": 50,
+    "questions": [
+      { "content": "Java chạy trên nền tảng nào?", "optionA": "Chỉ Windows", "optionB": "Chỉ Linux", "optionC": "JVM (Máy ảo Java)", "optionD": "Trình duyệt Web", "correctAnswer": 3 },
+      { "content": "Kích thước của kiểu int là bao nhiêu?", "optionA": "8 bit", "optionB": "16 bit", "optionC": "32 bit", "optionD": "64 bit", "correctAnswer": 3 },
+      { "content": "Đâu là từ khóa hợp lệ để khai báo hằng số?", "optionA": "const", "optionB": "final", "optionC": "static", "optionD": "immutable", "correctAnswer": 2 },
+      { "content": "Kết quả của 10 % 3 là?", "optionA": "1", "optionB": "3", "optionC": "3.33", "optionD": "0", "correctAnswer": 1 },
+      { "content": "Vòng lặp nào luôn chạy ít nhất 1 lần?", "optionA": "for", "optionB": "while", "optionC": "do-while", "optionD": "foreach", "correctAnswer": 3 },
+      { "content": "Phương thức main() trả về kiểu gì?", "optionA": "int", "optionB": "void", "optionC": "String", "optionD": "Object", "correctAnswer": 2 },
+      { "content": "Để in ra màn hình console, ta dùng lệnh nào?", "optionA": "System.out.println()", "optionB": "console.log()", "optionC": "print()", "optionD": "echo", "correctAnswer": 1 },
+      { "content": "String là kiểu dữ liệu gì?", "optionA": "Nguyên thủy (Primitive)", "optionB": "Tham chiếu (Reference)", "optionC": "Wrapper", "optionD": "Không xác định", "correctAnswer": 2 }
+    ]
+  },
+  {
+    "title": "2. Java OOP (Hướng đối tượng)",
+    "description": "Class, Object, Kế thừa, Đa hình và Đóng gói.",
+    "duration": 20,
+    "passThreshold": 60,
+    "questions": [
+      { "content": "OOP là viết tắt của gì?", "optionA": "Object Oriented Programming", "optionB": "Object Over Process", "optionC": "Only Object Programming", "optionD": "Objective On Project", "correctAnswer": 1 },
+      { "content": "Tính chất nào KHÔNG phải của OOP?", "optionA": "Đa hình", "optionB": "Kế thừa", "optionC": "Đóng gói", "optionD": "Biên dịch", "correctAnswer": 4 },
+      { "content": "Từ khóa nào dùng để kế thừa class?", "optionA": "implements", "optionB": "extends", "optionC": "super", "optionD": "inherits", "correctAnswer": 2 },
+      { "content": "Một class có thể extends bao nhiêu class cha?", "optionA": "1", "optionB": "2", "optionC": "Vô số", "optionD": "Tùy ý", "correctAnswer": 1 },
+      { "content": "Từ khóa 'this' tham chiếu đến cái gì?", "optionA": "Class cha", "optionB": "Đối tượng hiện tại", "optionC": "Phương thức static", "optionD": "Package", "correctAnswer": 2 },
+      { "content": "Interface có thể chứa constructor không?", "optionA": "Có", "optionB": "Không", "optionC": "Chỉ private constructor", "optionD": "Tùy phiên bản Java", "correctAnswer": 2 },
+      { "content": "Overloading là gì?", "optionA": "Ghi đè phương thức cha", "optionB": "Nạp chồng phương thức cùng tên", "optionC": "Báo lỗi bộ nhớ", "optionD": "Chạy đa luồng", "correctAnswer": 2 },
+      { "content": "Constructor có kiểu trả về không?", "optionA": "Có, void", "optionB": "Có, int", "optionC": "Không", "optionD": "Có, Object", "correctAnswer": 3 }
+    ]
+  },
+  {
+    "title": "3. Java Collections & Stream",
+    "description": "List, Set, Map, Stream API và Lambda Expression.",
+    "duration": 25,
+    "passThreshold": 65,
+    "questions": [
+      { "content": "ArrayList implements interface nào?", "optionA": "Set", "optionB": "Queue", "optionC": "List", "optionD": "Map", "correctAnswer": 3 },
+      { "content": "Set có đặc điểm gì?", "optionA": "Lưu phần tử trùng lặp", "optionB": "Không lưu trùng lặp", "optionC": "Luôn sắp xếp", "optionD": "Có Key-Value", "correctAnswer": 2 },
+      { "content": "HashMap lưu dữ liệu dạng nào?", "optionA": "Index-Value", "optionB": "Key-Value", "optionC": "Node-Link", "optionD": "Tree", "correctAnswer": 2 },
+      { "content": "Stream API có từ phiên bản nào?", "optionA": "Java 5", "optionB": "Java 7", "optionC": "Java 8", "optionD": "Java 11", "correctAnswer": 3 },
+      { "content": "Lambda Expression dùng để làm gì?", "optionA": "Viết code ngắn gọn cho Functional Interface", "optionB": "Tạo class mới", "optionC": "Kết nối Database", "optionD": "Xử lý ngoại lệ", "correctAnswer": 1 },
+      { "content": "Hàm .filter() trong Stream dùng để?", "optionA": "Sắp xếp", "optionB": "Lọc dữ liệu theo điều kiện", "optionC": "Biến đổi dữ liệu", "optionD": "Gộp dữ liệu", "correctAnswer": 2 },
+      { "content": "LinkedList hoạt động tốt nhất khi nào?", "optionA": "Truy xuất ngẫu nhiên", "optionB": "Thêm/Xóa phần tử thường xuyên", "optionC": "Sắp xếp", "optionD": "Tìm kiếm nhị phân", "correctAnswer": 2 }
+    ]
+  },
+  {
+    "title": "4. Android UI & Layout",
+    "description": "XML Layout, View, ViewGroup, ConstraintLayout.",
+    "duration": 20,
+    "passThreshold": 60,
+    "questions": [
+      { "content": "File thiết kế giao diện nằm ở đâu?", "optionA": "res/values", "optionB": "res/drawable", "optionC": "res/layout", "optionD": "java/ui", "correctAnswer": 3 },
+      { "content": "ConstraintLayout dùng để làm gì?", "optionA": "Xếp chồng các View", "optionB": "Thiết kế giao diện phẳng linh hoạt", "optionC": "Xếp theo chiều dọc", "optionD": "Tạo danh sách", "correctAnswer": 2 },
+      { "content": "Thuộc tính layout_width='match_parent' nghĩa là gì?", "optionA": "Bằng nội dung bên trong", "optionB": "Bằng kích thước cha", "optionC": "Cố định 100dp", "optionD": "Tự động tính toán", "correctAnswer": 2 },
+      { "content": "Đơn vị kích thước chữ nên dùng là?", "optionA": "dp", "optionB": "px", "optionC": "sp", "optionD": "mm", "correctAnswer": 3 },
+      { "content": "View nào dùng để nhập văn bản?", "optionA": "TextView", "optionB": "EditText", "optionC": "Button", "optionD": "ImageView", "correctAnswer": 2 },
+      { "content": "LinearLayout có thể sắp xếp theo hướng nào?", "optionA": "Chỉ ngang", "optionB": "Chỉ dọc", "optionC": "Ngang hoặc Dọc (orientation)", "optionD": "Hình tròn", "correctAnswer": 3 },
+      { "content": "RecyclerView dùng để làm gì?", "optionA": "Hiển thị danh sách lớn hiệu năng cao", "optionB": "Hiển thị web", "optionC": "Lưu trữ dữ liệu", "optionD": "Chụp ảnh", "correctAnswer": 1 }
+    ]
+  },
+  {
+    "title": "5. Android Activity & Fragment",
+    "description": "Vòng đời (Lifecycle), Intent, Fragment Manager.",
+    "duration": 30,
+    "passThreshold": 70,
+    "questions": [
+      { "content": "Hàm nào chạy đầu tiên trong Activity?", "optionA": "onStart", "optionB": "onCreate", "optionC": "onResume", "optionD": "onAttach", "correctAnswer": 2 },
+      { "content": "Khi Activity bị che khuất một phần, hàm nào được gọi?", "optionA": "onPause", "optionB": "onStop", "optionC": "onDestroy", "optionD": "onHide", "correctAnswer": 1 },
+      { "content": "Intent dùng để làm gì?", "optionA": "Lưu dữ liệu", "optionB": "Giao tiếp giữa các thành phần (Chuyển màn hình)", "optionC": "Vẽ giao diện", "optionD": "Kết nối mạng", "correctAnswer": 2 },
+      { "content": "Fragment có vòng đời riêng không?", "optionA": "Không, phụ thuộc Activity", "optionB": "Có", "optionC": "Chỉ khi dùng trong Service", "optionD": "Chỉ trên Android 10", "correctAnswer": 2 },
+      { "content": "Hàm onDestroy được gọi khi nào?", "optionA": "Khi xoay màn hình", "optionB": "Khi Activity bị hủy hoàn toàn", "optionC": "Khi nhấn nút Home", "optionD": "Khi tắt màn hình", "correctAnswer": 2 },
+      { "content": "Để truyền dữ liệu qua Intent ta dùng hàm nào?", "optionA": "setData()", "optionB": "putExtra()", "optionC": "send()", "optionD": "post()", "correctAnswer": 2 },
+      { "content": "Activity khai báo ở đâu?", "optionA": "MainActivity.java", "optionB": "AndroidManifest.xml", "optionC": "build.gradle", "optionD": "strings.xml", "correctAnswer": 2 }
+    ]
+  },
+  {
+    "title": "6. Android Data Storage",
+    "description": "SharedPreferences, Room Database, File System.",
+    "duration": 25,
+    "passThreshold": 60,
+    "questions": [
+      { "content": "SharedPreferences thích hợp lưu loại dữ liệu nào?", "optionA": "Danh sách lớn", "optionB": "File ảnh", "optionC": "Cấu hình nhỏ (Key-Value)", "optionD": "Video", "correctAnswer": 3 },
+      { "content": "Room Database là thư viện bao bọc trên?", "optionA": "MySQL", "optionB": "SQLite", "optionC": "Realm", "optionD": "Firebase", "correctAnswer": 2 },
+      { "content": "Annotation @Entity trong Room dùng để làm gì?", "optionA": "Khai báo Bảng (Table)", "optionB": "Khai báo Query", "optionC": "Khai báo Khóa chính", "optionD": "Bỏ qua trường", "correctAnswer": 1 },
+      { "content": "DAO viết tắt của gì?", "optionA": "Data Access Object", "optionB": "Database And Object", "optionC": "Direct Access Origin", "optionD": "Disk Area Output", "correctAnswer": 1 },
+      { "content": "LiveData có đặc điểm gì?", "optionA": "Chạy nhanh hơn", "optionB": "Nhận biết vòng đời (Lifecycle-aware)", "optionC": "Lưu vĩnh viễn", "optionD": "Mã hóa dữ liệu", "correctAnswer": 2 },
+      { "content": "Để thực hiện ghi vào Database, ta nên chạy ở luồng nào?", "optionA": "Main Thread", "optionB": "UI Thread", "optionC": "Background Thread", "optionD": "Render Thread", "correctAnswer": 3 }
+    ]
+  },
+  {
+    "title": "7. Networking & API",
+    "description": "HTTP, REST API, Retrofit, JSON Parsing.",
+    "duration": 30,
+    "passThreshold": 75,
+    "questions": [
+      { "content": "HTTP Method nào dùng để lấy dữ liệu?", "optionA": "POST", "optionB": "GET", "optionC": "PUT", "optionD": "DELETE", "correctAnswer": 2 },
+      { "content": "Mã phản hồi 200 nghĩa là gì?", "optionA": "Lỗi Server", "optionB": "Không tìm thấy", "optionC": "Thành công (OK)", "optionD": "Chưa xác thực", "correctAnswer": 3 },
+      { "content": "Mã phản hồi 404 nghĩa là gì?", "optionA": "Bad Request", "optionB": "Not Found", "optionC": "Unauthorized", "optionD": "Forbidden", "correctAnswer": 2 },
+      { "content": "Thư viện nào phổ biến để gọi API trong Android?", "optionA": "Volley", "optionB": "Retrofit", "optionC": "OkHttp", "optionD": "Cả 3 đều đúng", "correctAnswer": 4 },
+      { "content": "JSON là viết tắt của?", "optionA": "Java Standard Object Network", "optionB": "JavaScript Object Notation", "optionC": "Java Source Open Node", "optionD": "Just Simple Object Name", "correctAnswer": 2 },
+      { "content": "Để parse JSON sang Object Java ta dùng thư viện nào?", "optionA": "GSON", "optionB": "JUNIT", "optionC": "GLIDE", "optionD": "ROOM", "correctAnswer": 1 },
+      { "content": "API là viết tắt của?", "optionA": "Application Programming Interface", "optionB": "Android Programming Interface", "optionC": "Automated Program Input", "optionD": "Application Project Index", "correctAnswer": 1 }
+    ]
+  },
+  {
+    "title": "8. Architecture Pattern",
+    "description": "MVC, MVP, MVVM và Clean Architecture.",
+    "duration": 35,
+    "passThreshold": 80,
+    "questions": [
+      { "content": "MVVM viết tắt của gì?", "optionA": "Model-View-ViewMap", "optionB": "Model-View-ViewModel", "optionC": "Model-View-ViewManager", "optionD": "Module-View-VirtualMachine", "correctAnswer": 2 },
+      { "content": "Trong MVVM, View có được giữ tham chiếu đến Model không?", "optionA": "Có", "optionB": "Không, chỉ ViewModel giữ", "optionC": "Tùy ý", "optionD": "Chỉ khi dùng DataBinding", "correctAnswer": 2 },
+      { "content": "Lợi ích của MVVM là gì?", "optionA": "Tách biệt logic và UI", "optionB": "Dễ test hơn", "optionC": "Dễ bảo trì", "optionD": "Cả 3 ý trên", "correctAnswer": 4 },
+      { "content": "ViewModel dùng để làm gì?", "optionA": "Lưu trữ và quản lý dữ liệu cho UI", "optionB": "Vẽ giao diện", "optionC": "Lưu xuống file", "optionD": "Gọi API trực tiếp", "correctAnswer": 1 },
+      { "content": "Singleton Pattern đảm bảo điều gì?", "optionA": "Tạo vô số object", "optionB": "Chỉ có duy nhất 1 instance của class", "optionC": "Chạy nhanh hơn", "optionD": "Bảo mật dữ liệu", "correctAnswer": 2 },
+      { "content": "Observer Pattern thường dùng với component nào?", "optionA": "LiveData / Flow", "optionB": "Button", "optionC": "SQLite", "optionD": "String", "correctAnswer": 1 }
+    ]
+  },
+  {
+    "title": "9. Git & Version Control",
+    "description": "Các lệnh Git cơ bản, quy trình làm việc nhóm.",
+    "duration": 15,
+    "passThreshold": 50,
+    "questions": [
+      { "content": "Lệnh 'git init' dùng để làm gì?", "optionA": "Khởi tạo kho chứa mới", "optionB": "Tải code về", "optionC": "Đẩy code lên", "optionD": "Xóa code", "correctAnswer": 1 },
+      { "content": "Lệnh 'git clone' dùng để?", "optionA": "Sao chép repository từ remote về local", "optionB": "Tạo nhánh mới", "optionC": "Gộp nhánh", "optionD": "Xem lịch sử", "correctAnswer": 1 },
+      { "content": "Lệnh 'git commit' có tác dụng gì?", "optionA": "Lưu thay đổi vào local repository", "optionB": "Đẩy lên server", "optionC": "Thêm file vào staging", "optionD": "Hủy thay đổi", "correctAnswer": 1 },
+      { "content": "Lệnh 'git push' dùng để?", "optionA": "Lấy code mới về", "optionB": "Đẩy commit lên remote repository", "optionC": "Gộp code", "optionD": "Tạo tag", "correctAnswer": 2 },
+      { "content": "File .gitignore dùng để làm gì?", "optionA": "Liệt kê file cần theo dõi", "optionB": "Liệt kê file/thư mục Git sẽ bỏ qua", "optionC": "Cấu hình user", "optionD": "Lưu mật khẩu", "correctAnswer": 2 },
+      { "content": "Nhánh mặc định của Git thường tên là?", "optionA": "main / master", "optionB": "dev", "optionC": "feature", "optionD": "release", "correctAnswer": 1 }
+    ]
+  },
+  {
+    "title": "10. Tư duy Logic & IQ",
+    "description": "Bài test IQ và khả năng tư duy logic cơ bản.",
+    "duration": 20,
+    "passThreshold": 70,
+    "questions": [
+      { "content": "Số tiếp theo của dãy: 2, 4, 8, 16, ...?", "optionA": "24", "optionB": "32", "optionC": "20", "optionD": "30", "correctAnswer": 2 },
+      { "content": "Số tiếp theo của dãy: 1, 1, 2, 3, 5, 8, ...?", "optionA": "11", "optionB": "12", "optionC": "13", "optionD": "15", "correctAnswer": 3 },
+      { "content": "Nếu Mèo = 3, Chó = 3, Gà = 2. Thì Cá = ?", "optionA": "1", "optionB": "2", "optionC": "3", "optionD": "4", "correctAnswer": 2 },
+      { "content": "Cái gì càng rửa càng bẩn?", "optionA": "Quần áo", "optionB": "Nước", "optionC": "Bát đĩa", "optionD": "Xe cộ", "correctAnswer": 2 },
+      { "content": "Tháng nào ngắn nhất trong năm?", "optionA": "Tháng 2", "optionB": "Tháng 5", "optionC": "Tháng Ba (ít chữ nhất)", "optionD": "Tháng 12", "correctAnswer": 3 },
+      { "content": "Binary của số 5 là?", "optionA": "100", "optionB": "101", "optionC": "110", "optionD": "111", "correctAnswer": 2 }
+    ]
+  }
+]
